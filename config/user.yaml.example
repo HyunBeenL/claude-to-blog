@@ -1,0 +1,18 @@
+# 사용자 설정 예시
+# 이 파일을 user.yaml로 복사하여 사용하세요
+
+# Hashnode API 설정 (필수)
+hashnode:
+  api_key: "YOUR_HASHNODE_API_KEY"
+  publication_id: "YOUR_PUBLICATION_ID"
+  blog_url: "https://yourblog.hashnode.dev"
+
+# Ollama 설정 (선택사항 - 기본값과 다를 경우만)
+# ollama:
+#   url: "http://localhost:11434"
+#   model: "qwen2.5:14b"
+
+# UI 설정 (선택사항)
+# ui:
+#   theme: "dark"
+#   font_size: 14

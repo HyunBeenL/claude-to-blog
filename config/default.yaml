@@ -1,0 +1,47 @@
+# Claude-to-Blog 기본 설정
+
+app:
+  name: "Claude-to-Blog"
+  version: "2.0.0"
+  language: "ko"
+
+# Claude Code 설정
+claude:
+  sessions_dir: "~/.claude/sessions"
+  auto_scan: true
+
+# Ollama 설정
+ollama:
+  url: "http://localhost:11434"
+  model: "qwen2.5:14b"
+  timeout: 300
+  temperature: 0.7
+
+# Hashnode 설정
+hashnode:
+  api_url: "https://gql.hashnode.com"
+  api_key: ""  # user.yaml에서 설정
+  publication_id: ""  # user.yaml에서 설정
+  blog_url: ""  # user.yaml에서 설정
+  default_visibility: "draft"  # draft, public
+
+# 데이터 경로
+paths:
+  data_dir: "./data"
+  conversations_dir: "./data/conversations"
+  drafts_dir: "./data/drafts"
+  logs_dir: "./logs"
+
+# UI 설정
+ui:
+  theme: "light"  # light, dark
+  window_width: 1200
+  window_height: 800
+  font_size: 12
+
+# 로깅
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "{time:YYYY-MM-DD HH:mm:ss} | {level: <8} | {message}"
+  rotation: "10 MB"
+  retention: "1 week"

@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.spec
+
+# 사용자 설정 (API 키 포함)
+config/user.yaml
+
+# 로그
+logs/
+
+# 데이터
+data/conversations/
+data/drafts/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
